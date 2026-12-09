@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+<title id="t">Generative adversarial network</title>
+<desc id="d">A generator turns random numbers into fake households, a discriminator compares them with seed households, and its feedback trains the generator. Three histograms of household size show early training, a good fit, and mode collapse where large households are never generated.</desc>
+<rect width="1200" height="560" fill="#F8F7F2"/>
+<text x="40.0" y="44.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#204E4A" text-anchor="start">A generative adversarial network trains a forger against a detector</text>
+<text x="40.0" y="120.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#55626B" text-anchor="start">random</text>
+<text x="40.0" y="136.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#55626B" text-anchor="start">numbers</text>
+<line x1="98.0" y1="126.0" x2="136.0" y2="126.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="136.0,126.0 127.7,129.5 127.7,122.5" fill="#204E4A"/>
+<rect x="140.0" y="96.0" width="190.0" height="64.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="235.0" y="124.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Generator</text>
+<text x="235.0" y="144.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="middle">makes fake households</text>
+<rect x="140.0" y="290.0" width="190.0" height="64.0" rx="6" fill="#DCE8DF" stroke="#204E4A" stroke-width="1.2"/>
+<text x="235.0" y="318.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Seed households</text>
+<text x="235.0" y="338.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="middle">real records</text>
+<rect x="400.0" y="190.0" width="170.0" height="70.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="485.0" y="220.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Discriminator</text>
+<text x="485.0" y="240.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="middle">real or fake?</text>
+<line x1="330.0" y1="140.0" x2="398.0" y2="205.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="398.0,205.0 389.6,201.8 394.4,196.7" fill="#204E4A"/>
+<text x="372.0" y="160.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#55626B" text-anchor="start">fake</text>
+<line x1="330.0" y1="310.0" x2="398.0" y2="248.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="398.0,248.0 394.2,256.2 389.5,251.0" fill="#204E4A"/>
+<text x="372.0" y="300.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#55626B" text-anchor="start">real</text>
+<path d="M485 190 V70 H235 V92" fill="none" stroke="#86662A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polygon points="235,95 230,85 240,85" fill="#86662A"/>
+<text x="250.0" y="64.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#86662A" text-anchor="start">its mistakes tell the generator what gave it away</text>
+<text x="40.0" y="410.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">Each round, the discriminator gets better at spotting fakes and the</text>
+<text x="40.0" y="428.9" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">generator gets better at making them. Training stops when the fakes are</text>
+<text x="40.0" y="447.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">hard to tell apart. The generator is then used alone to make as many</text>
+<text x="40.0" y="466.7" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">households as needed.</text>
+<text x="640.0" y="92.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#263238" text-anchor="start">Household size: seed vs generated</text>
+<text x="640.0" y="130.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">Early in training</text>
+<rect x="640.0" y="235.6" width="18.0" height="64.4" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="638.0" y="277.0" width="22.0" height="23.0" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="649.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">1</text>
+<rect x="666.0" y="221.8" width="18.0" height="78.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="664.0" y="249.4" width="22.0" height="50.6" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="675.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">2</text>
+<rect x="692.0" y="265.5" width="18.0" height="34.5" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="690.0" y="272.4" width="22.0" height="27.6" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="701.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">3</text>
+<rect x="718.0" y="270.1" width="18.0" height="29.9" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="716.0" y="242.5" width="22.0" height="57.5" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="727.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">4</text>
+<rect x="744.0" y="286.2" width="18.0" height="13.8" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="742.0" y="281.6" width="22.0" height="18.4" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="753.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">5</text>
+<rect x="770.0" y="290.8" width="18.0" height="9.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="768.0" y="247.1" width="22.0" height="52.9" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="779.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">6+</text>
+<text x="640.0" y="342.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">generated sizes look</text>
+<text x="640.0" y="358.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">nothing like the seed</text>
+<text x="825.0" y="130.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">After training</text>
+<rect x="825.0" y="235.6" width="18.0" height="64.4" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="823.0" y="237.9" width="22.0" height="62.1" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="834.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">1</text>
+<rect x="851.0" y="221.8" width="18.0" height="78.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="849.0" y="224.1" width="22.0" height="75.9" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="860.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">2</text>
+<rect x="877.0" y="265.5" width="18.0" height="34.5" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="875.0" y="260.9" width="22.0" height="39.1" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="886.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">3</text>
+<rect x="903.0" y="270.1" width="18.0" height="29.9" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="901.0" y="272.4" width="22.0" height="27.6" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="912.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">4</text>
+<rect x="929.0" y="286.2" width="18.0" height="13.8" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="927.0" y="283.9" width="22.0" height="16.1" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="938.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">5</text>
+<rect x="955.0" y="290.8" width="18.0" height="9.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="953.0" y="290.8" width="22.0" height="9.2" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="964.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">6+</text>
+<text x="825.0" y="342.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">close to the seed,</text>
+<text x="825.0" y="358.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">including the tail</text>
+<text x="1010.0" y="130.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">Mode collapse</text>
+<rect x="1010.0" y="235.6" width="18.0" height="64.4" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="1008.0" y="288.5" width="22.0" height="11.5" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="1019.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">1</text>
+<rect x="1036.0" y="221.8" width="18.0" height="78.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="1034.0" y="173.5" width="22.0" height="126.5" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="1045.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">2</text>
+<rect x="1062.0" y="265.5" width="18.0" height="34.5" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="1060.0" y="295.4" width="22.0" height="4.6" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="1071.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">3</text>
+<rect x="1088.0" y="270.1" width="18.0" height="29.9" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<rect x="1086.0" y="212.6" width="22.0" height="87.4" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="1097.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">4</text>
+<rect x="1114.0" y="286.2" width="18.0" height="13.8" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="1123.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">5</text>
+<rect x="1140.0" y="290.8" width="18.0" height="9.2" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="1149.0" y="316.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#55626B" text-anchor="middle">6+</text>
+<text x="1010.0" y="342.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">only the easy sizes;</text>
+<text x="1010.0" y="358.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">large households vanish</text>
+<rect x="640.0" y="396.0" width="14.0" height="14.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="660.0" y="408.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">seed</text>
+<rect x="712.0" y="396.0" width="14.0" height="14.0" rx="0" fill="none" stroke="#86662A" stroke-width="2"/>
+<text x="732.0" y="408.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">generated</text>
+<text x="640.0" y="440.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">Bar heights are made up for the picture.</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+<title id="t">Bayesian network for a household</title>
+<desc id="d">Left: five attributes linked by arrows (age to size, size to workers and cars, workers to income, income to cars). Right: one household drawn attribute by attribute from conditional probabilities.</desc>
+<rect width="1200" height="560" fill="#F8F7F2"/>
+<text x="40.0" y="44.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#204E4A" text-anchor="start">A Bayesian network builds a household one attribute at a time</text>
+<rect x="60.0" y="110.0" width="170.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="145.0" y="140.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Head's age</text>
+<rect x="60.0" y="250.0" width="170.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="145.0" y="280.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Household size</text>
+<rect x="290.0" y="250.0" width="170.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="375.0" y="280.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Workers</text>
+<rect x="290.0" y="390.0" width="170.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="375.0" y="420.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Income</text>
+<rect x="60.0" y="390.0" width="170.0" height="48.0" rx="6" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.6"/>
+<text x="145.0" y="420.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="middle">Cars</text>
+<line x1="145.0" y1="158.0" x2="145.0" y2="248.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="145.0,248.0 141.5,239.7 148.5,239.7" fill="#204E4A"/>
+<line x1="230.0" y1="274.0" x2="288.0" y2="274.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="288.0,274.0 279.7,277.5 279.7,270.5" fill="#204E4A"/>
+<line x1="375.0" y1="298.0" x2="375.0" y2="388.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="375.0,388.0 371.5,379.7 378.5,379.7" fill="#204E4A"/>
+<line x1="145.0" y1="298.0" x2="145.0" y2="388.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="145.0,388.0 141.5,379.7 148.5,379.7" fill="#204E4A"/>
+<line x1="290.0" y1="414.0" x2="232.0" y2="414.0" stroke="#204E4A" stroke-width="1.6"/><polygon points="232.0,414.0 240.3,410.5 240.3,417.5" fill="#204E4A"/>
+<text x="60.0" y="480.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">An arrow means "depends on". Cars depends on household size</text>
+<text x="60.0" y="498.2" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">and income only, so the model needs a small table of cars by</text>
+<text x="60.0" y="516.4" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">size and income, not one cell for every combination of all</text>
+<text x="60.0" y="534.6" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">five attributes.</text>
+<text x="560.0" y="100.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#263238" text-anchor="start">Drawing one new household, top to bottom</text>
+<text x="560.0" y="140.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">1. Head's age</text>
+<text x="560.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start" font-style="italic">no parents</text>
+<rect x="750.0" y="124.0" width="86.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="793.0" y="142.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">&lt;35</text>
+<text x="793.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.22</text>
+<rect x="838.0" y="124.0" width="118.0" height="42.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="897.0" y="142.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">35-49</text>
+<text x="897.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="middle">.30</text>
+<rect x="958.0" y="124.0" width="106.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="1011.0" y="142.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">50-64</text>
+<text x="1011.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.27</text>
+<rect x="1066.0" y="124.0" width="82.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="1107.0" y="142.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">65+</text>
+<text x="1107.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.21</text>
+<text x="560.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">2. Household size</text>
+<text x="560.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start" font-style="italic">given age 35-49</text>
+<rect x="750.0" y="188.0" width="70.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="785.0" y="206.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">1</text>
+<text x="785.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.18</text>
+<rect x="822.0" y="188.0" width="102.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="873.0" y="206.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">2</text>
+<text x="873.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.26</text>
+<rect x="926.0" y="188.0" width="74.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="963.0" y="206.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">3</text>
+<text x="963.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.19</text>
+<rect x="1002.0" y="188.0" width="146.0" height="42.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="1075.0" y="206.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">4+</text>
+<text x="1075.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="middle">.37</text>
+<text x="560.0" y="268.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">3. Workers</text>
+<text x="560.0" y="286.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start" font-style="italic">given size 4+</text>
+<rect x="750.0" y="252.0" width="22.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="761.0" y="270.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">0</text>
+<text x="761.0" y="286.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.06</text>
+<rect x="774.0" y="252.0" width="150.0" height="42.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="849.0" y="270.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="849.0" y="286.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="middle">.38</text>
+<rect x="926.0" y="252.0" width="222.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="1037.0" y="270.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">2+</text>
+<text x="1037.0" y="286.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.56</text>
+<text x="560.0" y="332.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">4. Income</text>
+<text x="560.0" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start" font-style="italic">given 1 worker</text>
+<rect x="750.0" y="316.0" width="134.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="817.0" y="334.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">&lt;$50k</text>
+<text x="817.0" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.34</text>
+<rect x="886.0" y="316.0" width="162.0" height="42.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="967.0" y="334.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">$50-100k</text>
+<text x="967.0" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="middle">.41</text>
+<rect x="1050.0" y="316.0" width="98.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="1099.0" y="334.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">$100k+</text>
+<text x="1099.0" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.25</text>
+<text x="560.0" y="396.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">5. Cars</text>
+<text x="560.0" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start" font-style="italic">given size 4+ and $50-100k</text>
+<rect x="750.0" y="380.0" width="18.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="759.0" y="398.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">0</text>
+<text x="759.0" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.05</text>
+<rect x="770.0" y="380.0" width="150.0" height="42.0" rx="0" fill="#204E4A" stroke="none" stroke-width="1"/>
+<text x="845.0" y="398.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="845.0" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="middle">.38</text>
+<rect x="922.0" y="380.0" width="226.0" height="42.0" rx="0" fill="#DCE8DF" stroke="none" stroke-width="1"/>
+<text x="1035.0" y="398.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#263238" text-anchor="middle">2+</text>
+<text x="1035.0" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#263238" text-anchor="middle">.57</text>
+<text x="560.0" y="464.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#263238" text-anchor="start">Result:</text>
+<text x="622.0" y="464.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#204E4A" text-anchor="start">head 35-49, 4+ people, 1 worker, $50-100k, 1 car</text>
+<text x="560.0" y="490.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">Teal is the value drawn at each step. The probabilities are made up for the picture; a real</text>
+<text x="560.0" y="506.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">network learns them from the seed.</text>
+</svg>

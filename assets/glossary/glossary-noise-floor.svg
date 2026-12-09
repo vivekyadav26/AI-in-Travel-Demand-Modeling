@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+<title id="t">Noise floor</title>
+<desc id="d">Two number lines of ABM outputs. In the first, runs on a changed population fall inside the spread of repeated runs on the baseline population. In the second, they fall clearly outside it.</desc>
+<rect width="1200" height="500" fill="#F8F7F2"/>
+<text x="40.0" y="44.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#204E4A" text-anchor="start">The noise floor: how much an ABM's results move when only the random seed changes</text>
+<text x="40.0" y="70.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">Each dot is one ABM run. Gray dots run the same baseline population with different random seeds; their spread is the noise floor. Teal dots run a changed</text>
+<text x="40.0" y="88.9" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">population. A change counts only if it clearly leaves the band.</text>
+<text x="40.0" y="150.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#263238" text-anchor="start">Daily tours per person</text>
+<rect x="368.0" y="168.0" width="84.0" height="44.0" rx="3" fill="#DCE8DF" stroke="none" stroke-width="0"/>
+<line x1="60" y1="218" x2="760" y2="218" stroke="#D8DDD5" stroke-width="1"/>
+<text x="60.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">2.90</text>
+<text x="200.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">3.00</text>
+<text x="340.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">3.10</text>
+<text x="480.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">3.20</text>
+<text x="620.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">3.30</text>
+<text x="760.0" y="236.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">3.40</text>
+<circle cx="368.0" cy="182" r="7" fill="#8A8F98"/>
+<circle cx="452.0" cy="182" r="7" fill="#8A8F98"/>
+<circle cx="410.0" cy="182" r="7" fill="#8A8F98"/>
+<circle cx="396.0" cy="200" r="7" fill="#204E4A"/>
+<circle cx="452.0" cy="200" r="7" fill="#204E4A"/>
+<circle cx="438.0" cy="200" r="7" fill="#204E4A"/>
+<text x="820.0" y="184.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">difference +0.01</text>
+<text x="820.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#55626B" text-anchor="start">= 0.4 × the seed-to-seed SD</text>
+<text x="820.0" y="226.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">inside the noise floor: not an effect of the</text>
+<text x="820.0" y="242.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">population</text>
+<text x="40.0" y="290.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#263238" text-anchor="start">Transit share of tours (%)</text>
+<rect x="312.0" y="308.0" width="42.0" height="44.0" rx="3" fill="#DCE8DF" stroke="none" stroke-width="0"/>
+<line x1="60" y1="358" x2="760" y2="358" stroke="#D8DDD5" stroke-width="1"/>
+<text x="60.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">10.0</text>
+<text x="200.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">11.0</text>
+<text x="340.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">12.0</text>
+<text x="480.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">13.0</text>
+<text x="620.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">14.0</text>
+<text x="760.0" y="376.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">15.0</text>
+<circle cx="312.0" cy="322" r="7" fill="#8A8F98"/>
+<circle cx="354.0" cy="322" r="7" fill="#8A8F98"/>
+<circle cx="340.0" cy="322" r="7" fill="#8A8F98"/>
+<circle cx="480.0" cy="340" r="7" fill="#204E4A"/>
+<circle cx="522.0" cy="340" r="7" fill="#204E4A"/>
+<circle cx="466.0" cy="340" r="7" fill="#204E4A"/>
+<text x="820.0" y="324.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">difference +1.10</text>
+<text x="820.0" y="344.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#86662A" text-anchor="start">= 7.2 × the seed-to-seed SD</text>
+<text x="820.0" y="366.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">well outside the noise floor: the population change</text>
+<text x="820.0" y="382.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">matters</text>
+<circle cx="46" cy="466" r="7" fill="#8A8F98"/>
+<text x="60.0" y="470.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">same population, different ABM seed</text>
+<circle cx="326" cy="466" r="7" fill="#204E4A"/>
+<text x="340.0" y="470.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">changed population</text>
+<rect x="500.0" y="458.0" width="22.0" height="14.0" rx="3" fill="#DCE8DF" stroke="none" stroke-width="0"/>
+<text x="530.0" y="470.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">noise floor (range of the gray runs)</text>
+<text x="880.0" y="470.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">Numbers are made up for the picture.</text>
+</svg>

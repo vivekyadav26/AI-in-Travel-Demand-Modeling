@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" width="1280" height="600" role="img" aria-labelledby="t d">
+<title id="t">A household the seed never sampled is missing from every later step</title>
+<desc id="d">Illustration of one household type missing from the seed sample: a three-generation, five-person household with no car. Because the synthesizer never produces it, it is also absent from every later step: auto ownership, day pattern, destinations, mode and assignment. Nothing reports the gap.</desc>
+<rect width="1280" height="600" fill="#F8F7F2"/>
+<rect x="656.5" y="87" width="24" height="473" fill="#DCE8DF" stroke="#204E4A" stroke-width="1.5" stroke-dasharray="5 4" rx="3"/>
+<text x="40.0" y="104.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#204E4A" text-anchor="start">Seed sample</text>
+<text x="40.0" y="124.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">one stack = one household</text>
+<text x="40.0" y="141.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">one square = one person</text>
+<rect x="259.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="259.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="259.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="286.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="286.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="313.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="313.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="313.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="340.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="367.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="394.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="394.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="394.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="394.0" y="106" width="9" height="9" fill="#204E4A"/>
+<rect x="421.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="448.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="448.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="448.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="475.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="475.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="475.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="475.0" y="106" width="9" height="9" fill="#204E4A"/>
+<rect x="475.0" y="95" width="9" height="9" fill="#204E4A"/>
+<rect x="502.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="529.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="529.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="529.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="529.0" y="106" width="9" height="9" fill="#204E4A"/>
+<rect x="556.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="556.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="583.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="610.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="637.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="637.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="637.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="664.0" y="139" width="9" height="9" fill="none" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="2 2"/>
+<rect x="664.0" y="128" width="9" height="9" fill="none" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="2 2"/>
+<rect x="664.0" y="117" width="9" height="9" fill="none" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="2 2"/>
+<rect x="664.0" y="106" width="9" height="9" fill="none" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="2 2"/>
+<rect x="664.0" y="95" width="9" height="9" fill="none" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="2 2"/>
+<rect x="691.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="718.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="718.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="745.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="772.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="772.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="772.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="772.0" y="106" width="9" height="9" fill="#204E4A"/>
+<rect x="799.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="799.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="799.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="826.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="853.0" y="139" width="9" height="9" fill="#204E4A"/>
+<rect x="853.0" y="128" width="9" height="9" fill="#204E4A"/>
+<rect x="853.0" y="117" width="9" height="9" fill="#204E4A"/>
+<rect x="853.0" y="106" width="9" height="9" fill="#204E4A"/>
+<rect x="853.0" y="95" width="9" height="9" fill="#204E4A"/>
+<rect x="880.0" y="139" width="9" height="9" fill="#204E4A"/>
+<path d="M668.5 82 V60 H698.5" fill="none" stroke="#204E4A" stroke-width="1.2"/>
+<text x="704.5" y="58.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#204E4A" text-anchor="start">Never sampled: three generations,</text>
+<text x="704.5" y="76.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#204E4A" text-anchor="start">five people, no car</text>
+<line x1="40" y1="164" x2="1240" y2="164" stroke="#D8DDD5" stroke-width="1.5"/>
+<rect x="242" y="190" width="664" height="66" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5" stroke-width="1"/>
+<text x="40.0" y="220.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="start">Auto ownership</text>
+<text x="40.0" y="239.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">cars per household</text>
+<rect x="257.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="284.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="284.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="284.5" y="218" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="311.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="311.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="311.5" y="218" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="338.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="367.5" y1="246" x2="375.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<rect x="392.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="392.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="419.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="446.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="446.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="475.5" y1="246" x2="483.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<line x1="502.5" y1="246" x2="510.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<line x1="529.5" y1="246" x2="537.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<rect x="554.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="554.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="583.5" y1="246" x2="591.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<rect x="608.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="635.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="635.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="691.5" y1="246" x2="699.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<rect x="716.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="716.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="745.5" y1="246" x2="753.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<rect x="770.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="770.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="797.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="824.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="851.5" y="242" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="851.5" y="230" width="12" height="8" rx="2" fill="#56758C"/>
+<rect x="851.5" y="218" width="12" height="8" rx="2" fill="#56758C"/>
+<line x1="880.5" y1="246" x2="888.5" y2="246" stroke="#8A8F98" stroke-width="1.5"/>
+<path d="M914 223.0 H934" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="942.0" y="220.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">The auto ownership model never sees it.</text>
+<rect x="242" y="266" width="664" height="66" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5" stroke-width="1"/>
+<text x="40.0" y="296.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="start">Day pattern</text>
+<text x="40.0" y="315.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">time out of home</text>
+<rect x="260.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="260.5" y="282.5" width="6" height="13.0" fill="#204E4A"/>
+<rect x="260.5" y="300.8" width="6" height="11.8" fill="#204E4A"/>
+<rect x="287.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="287.5" y="282.1" width="6" height="11.2" fill="#204E4A"/>
+<rect x="314.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="314.5" y="289.3" width="6" height="12.3" fill="#204E4A"/>
+<rect x="341.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="341.5" y="284.5" width="6" height="13.7" fill="#204E4A"/>
+<rect x="368.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="368.5" y="287.2" width="6" height="11.2" fill="#204E4A"/>
+<rect x="368.5" y="303.5" width="6" height="10.6" fill="#204E4A"/>
+<rect x="395.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="395.5" y="282.2" width="6" height="10.2" fill="#204E4A"/>
+<rect x="395.5" y="300.6" width="6" height="6.9" fill="#204E4A"/>
+<rect x="422.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="422.5" y="281.9" width="6" height="6.0" fill="#204E4A"/>
+<rect x="422.5" y="294.5" width="6" height="14.9" fill="#204E4A"/>
+<rect x="449.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="449.5" y="284.9" width="6" height="12.4" fill="#204E4A"/>
+<rect x="476.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="476.5" y="286.1" width="6" height="16.8" fill="#204E4A"/>
+<rect x="503.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="503.5" y="288.1" width="6" height="14.1" fill="#204E4A"/>
+<rect x="530.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="530.5" y="287.3" width="6" height="15.3" fill="#204E4A"/>
+<rect x="530.5" y="307.2" width="6" height="9.8" fill="#204E4A"/>
+<rect x="557.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="557.5" y="281.7" width="6" height="9.4" fill="#204E4A"/>
+<rect x="584.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="584.5" y="286.4" width="6" height="14.6" fill="#204E4A"/>
+<rect x="611.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="611.5" y="284.0" width="6" height="16.5" fill="#204E4A"/>
+<rect x="638.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="638.5" y="283.2" width="6" height="11.9" fill="#204E4A"/>
+<rect x="692.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="692.5" y="289.7" width="6" height="8.5" fill="#204E4A"/>
+<rect x="692.5" y="303.8" width="6" height="9.5" fill="#204E4A"/>
+<rect x="719.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="719.5" y="291.1" width="6" height="6.0" fill="#204E4A"/>
+<rect x="746.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="746.5" y="288.1" width="6" height="11.1" fill="#204E4A"/>
+<rect x="773.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="773.5" y="284.1" width="6" height="6.8" fill="#204E4A"/>
+<rect x="800.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="800.5" y="287.6" width="6" height="16.9" fill="#204E4A"/>
+<rect x="827.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="827.5" y="286.7" width="6" height="13.2" fill="#204E4A"/>
+<rect x="827.5" y="307.9" width="6" height="10.7" fill="#204E4A"/>
+<rect x="854.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="854.5" y="291.0" width="6" height="15.0" fill="#204E4A"/>
+<rect x="854.5" y="311.4" width="6" height="10.0" fill="#204E4A"/>
+<rect x="881.5" y="274" width="6" height="50" fill="#DCE8DF"/>
+<rect x="881.5" y="287.8" width="6" height="7.4" fill="#204E4A"/>
+<path d="M914 299.0 H934" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="942.0" y="296.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">No day pattern is drawn for any of its</text>
+<text x="942.0" y="314.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">five people.</text>
+<rect x="242" y="342" width="664" height="66" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5" stroke-width="1"/>
+<text x="40.0" y="372.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="start">Destinations</text>
+<text x="40.0" y="391.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">where trips go</text>
+<circle cx="261.6" cy="360.8" r="3" fill="#1F6B63"/>
+<circle cx="257.5" cy="356.2" r="3" fill="#1F6B63"/>
+<circle cx="258.7" cy="360.4" r="3" fill="#1F6B63"/>
+<circle cx="285.3" cy="379.8" r="3" fill="#1F6B63"/>
+<circle cx="289.0" cy="362.7" r="3" fill="#1F6B63"/>
+<circle cx="318.7" cy="394.1" r="3" fill="#1F6B63"/>
+<circle cx="312.9" cy="373.9" r="3" fill="#1F6B63"/>
+<circle cx="344.1" cy="395.7" r="3" fill="#1F6B63"/>
+<circle cx="339.5" cy="374.3" r="3" fill="#1F6B63"/>
+<circle cx="342.6" cy="358.3" r="3" fill="#1F6B63"/>
+<circle cx="373.8" cy="374.1" r="3" fill="#1F6B63"/>
+<circle cx="368.0" cy="375.7" r="3" fill="#1F6B63"/>
+<circle cx="399.0" cy="360.2" r="3" fill="#1F6B63"/>
+<circle cx="398.8" cy="355.1" r="3" fill="#1F6B63"/>
+<circle cx="422.6" cy="383.2" r="3" fill="#1F6B63"/>
+<circle cx="450.8" cy="392.1" r="3" fill="#1F6B63"/>
+<circle cx="453.0" cy="363.4" r="3" fill="#1F6B63"/>
+<circle cx="480.9" cy="380.7" r="3" fill="#1F6B63"/>
+<circle cx="482.6" cy="387.1" r="3" fill="#1F6B63"/>
+<circle cx="510.3" cy="387.9" r="3" fill="#1F6B63"/>
+<circle cx="503.2" cy="385.1" r="3" fill="#1F6B63"/>
+<circle cx="527.8" cy="368.9" r="3" fill="#1F6B63"/>
+<circle cx="530.9" cy="355.2" r="3" fill="#1F6B63"/>
+<circle cx="535.8" cy="364.9" r="3" fill="#1F6B63"/>
+<circle cx="565.7" cy="372.8" r="3" fill="#1F6B63"/>
+<circle cx="566.0" cy="395.5" r="3" fill="#1F6B63"/>
+<circle cx="582.7" cy="357.4" r="3" fill="#1F6B63"/>
+<circle cx="585.6" cy="373.7" r="3" fill="#1F6B63"/>
+<circle cx="619.3" cy="380.2" r="3" fill="#1F6B63"/>
+<circle cx="614.3" cy="389.3" r="3" fill="#1F6B63"/>
+<circle cx="618.1" cy="381.4" r="3" fill="#1F6B63"/>
+<circle cx="636.9" cy="389.1" r="3" fill="#1F6B63"/>
+<circle cx="698.5" cy="386.9" r="3" fill="#1F6B63"/>
+<circle cx="691.6" cy="374.1" r="3" fill="#1F6B63"/>
+<circle cx="693.5" cy="387.1" r="3" fill="#1F6B63"/>
+<circle cx="725.4" cy="373.5" r="3" fill="#1F6B63"/>
+<circle cx="718.4" cy="357.6" r="3" fill="#1F6B63"/>
+<circle cx="716.8" cy="395.7" r="3" fill="#1F6B63"/>
+<circle cx="745.3" cy="387.9" r="3" fill="#1F6B63"/>
+<circle cx="755.3" cy="388.7" r="3" fill="#1F6B63"/>
+<circle cx="747.7" cy="381.6" r="3" fill="#1F6B63"/>
+<circle cx="780.1" cy="354.9" r="3" fill="#1F6B63"/>
+<circle cx="771.7" cy="384.5" r="3" fill="#1F6B63"/>
+<circle cx="808.0" cy="372.2" r="3" fill="#1F6B63"/>
+<circle cx="800.0" cy="388.7" r="3" fill="#1F6B63"/>
+<circle cx="830.5" cy="362.9" r="3" fill="#1F6B63"/>
+<circle cx="828.4" cy="386.1" r="3" fill="#1F6B63"/>
+<circle cx="852.2" cy="389.0" r="3" fill="#1F6B63"/>
+<circle cx="862.3" cy="385.1" r="3" fill="#1F6B63"/>
+<circle cx="861.3" cy="381.8" r="3" fill="#1F6B63"/>
+<circle cx="889.0" cy="388.7" r="3" fill="#1F6B63"/>
+<circle cx="880.3" cy="359.5" r="3" fill="#1F6B63"/>
+<circle cx="889.0" cy="375.4" r="3" fill="#1F6B63"/>
+<path d="M914 375.0 H934" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="942.0" y="372.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">None of its trips get a destination.</text>
+<rect x="242" y="418" width="664" height="66" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5" stroke-width="1"/>
+<text x="40.0" y="448.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="start">Mode</text>
+<text x="40.0" y="467.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">car, transit or walk</text>
+<circle cx="263.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="263.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="290.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="290.5" cy="450" r="5" fill="#56758C"/>
+<circle cx="317.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="317.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="317.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="344.5" cy="434" r="5" fill="#7A9A84"/>
+<circle cx="371.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="371.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="371.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="398.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="398.5" cy="450" r="5" fill="#7A9A84"/>
+<circle cx="425.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="452.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="452.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="452.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="479.5" cy="434" r="5" fill="#7A9A84"/>
+<circle cx="479.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="479.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="506.5" cy="434" r="5" fill="#7A9A84"/>
+<circle cx="506.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="533.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="533.5" cy="450" r="5" fill="#56758C"/>
+<circle cx="533.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="560.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="560.5" cy="450" r="5" fill="#56758C"/>
+<circle cx="587.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="587.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="587.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="614.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="614.5" cy="450" r="5" fill="#7A9A84"/>
+<circle cx="614.5" cy="466" r="5" fill="#55626B"/>
+<circle cx="641.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="641.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="695.5" cy="434" r="5" fill="#7A9A84"/>
+<circle cx="695.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="722.5" cy="434" r="5" fill="#7A9A84"/>
+<circle cx="722.5" cy="450" r="5" fill="#56758C"/>
+<circle cx="749.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="749.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="776.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="776.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="803.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="803.5" cy="450" r="5" fill="#56758C"/>
+<circle cx="803.5" cy="466" r="5" fill="#56758C"/>
+<circle cx="830.5" cy="434" r="5" fill="#55626B"/>
+<circle cx="830.5" cy="450" r="5" fill="#55626B"/>
+<circle cx="830.5" cy="466" r="5" fill="#7A9A84"/>
+<circle cx="857.5" cy="434" r="5" fill="#56758C"/>
+<circle cx="857.5" cy="450" r="5" fill="#7A9A84"/>
+<circle cx="857.5" cy="466" r="5" fill="#7A9A84"/>
+<circle cx="884.5" cy="434" r="5" fill="#7A9A84"/>
+<path d="M914 451.0 H934" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="942.0" y="448.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">A fare or service change has no one here</text>
+<text x="942.0" y="466.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">to shift.</text>
+<rect x="242" y="494" width="664" height="66" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5" stroke-width="1"/>
+<text x="40.0" y="524.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#204E4A" text-anchor="start">Assignment</text>
+<text x="40.0" y="543.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">trips on the network</text>
+<line x1="263.5" y1="552" x2="263.5" y2="541.2" stroke="#55626B" stroke-width="3"/>
+<line x1="290.5" y1="552" x2="290.5" y2="519.8" stroke="#55626B" stroke-width="3"/>
+<line x1="317.5" y1="552" x2="317.5" y2="524.4" stroke="#55626B" stroke-width="3"/>
+<line x1="344.5" y1="552" x2="344.5" y2="541.3" stroke="#55626B" stroke-width="3"/>
+<line x1="371.5" y1="552" x2="371.5" y2="528.7" stroke="#55626B" stroke-width="3"/>
+<line x1="398.5" y1="552" x2="398.5" y2="517.0" stroke="#55626B" stroke-width="3"/>
+<line x1="425.5" y1="552" x2="425.5" y2="521.5" stroke="#55626B" stroke-width="3"/>
+<line x1="452.5" y1="552" x2="452.5" y2="539.4" stroke="#55626B" stroke-width="3"/>
+<line x1="479.5" y1="552" x2="479.5" y2="502.6" stroke="#55626B" stroke-width="3"/>
+<line x1="506.5" y1="552" x2="506.5" y2="510.5" stroke="#55626B" stroke-width="3"/>
+<line x1="533.5" y1="552" x2="533.5" y2="503.1" stroke="#55626B" stroke-width="3"/>
+<line x1="560.5" y1="552" x2="560.5" y2="537.8" stroke="#55626B" stroke-width="3"/>
+<line x1="587.5" y1="552" x2="587.5" y2="531.4" stroke="#55626B" stroke-width="3"/>
+<line x1="614.5" y1="552" x2="614.5" y2="540.4" stroke="#55626B" stroke-width="3"/>
+<line x1="641.5" y1="552" x2="641.5" y2="510.8" stroke="#55626B" stroke-width="3"/>
+<line x1="695.5" y1="552" x2="695.5" y2="531.2" stroke="#55626B" stroke-width="3"/>
+<line x1="722.5" y1="552" x2="722.5" y2="536.8" stroke="#55626B" stroke-width="3"/>
+<line x1="749.5" y1="552" x2="749.5" y2="525.1" stroke="#55626B" stroke-width="3"/>
+<line x1="776.5" y1="552" x2="776.5" y2="505.5" stroke="#55626B" stroke-width="3"/>
+<line x1="803.5" y1="552" x2="803.5" y2="509.2" stroke="#55626B" stroke-width="3"/>
+<line x1="830.5" y1="552" x2="830.5" y2="531.7" stroke="#55626B" stroke-width="3"/>
+<line x1="857.5" y1="552" x2="857.5" y2="536.0" stroke="#55626B" stroke-width="3"/>
+<line x1="884.5" y1="552" x2="884.5" y2="505.2" stroke="#55626B" stroke-width="3"/>
+<path d="M914 527.0 H934" stroke="#204E4A" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="942.0" y="524.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">Its trips never load on the network. No</text>
+<text x="942.0" y="542.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">step reports the gap.</text>
+<text x="250.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#55626B" text-anchor="start">Mode:</text>
+<circle cx="310" cy="590" r="5" fill="#55626B"/>
+<text x="320.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">car</text>
+<circle cx="400" cy="590" r="5" fill="#56758C"/>
+<text x="410.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">transit</text>
+<circle cx="490" cy="590" r="5" fill="#7A9A84"/>
+<text x="500.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">walk</text>
+<text x="1240.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="end" font-style="italic">Illustrative households, not model output.</text>
+</svg>

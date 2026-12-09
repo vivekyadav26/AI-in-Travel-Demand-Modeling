@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" role="img" aria-labelledby="t d">
+<title id="t">Feasibility against diversity in recent population synthesizers</title>
+<desc id="d">Scatter plot of feasibility (precision) against diversity (recall) for synthesizers in two studies. Lim et al. 2026: fine-tuned small LLM with Bayesian-network order 95.3% precision, 76.0% recall; same LLM with random order 90.8%, 80.3%; WGAN 81.4%, 80.8%; VAE 73.6%, 81.5%; GPT-4o few-shot 84.6%, 50.2%. Abbasi et al. 2026: fuse-first GAN 65.8%, 33.5%; joint GAN 80.9%, 40.4%; joint GAN with diversity penalty 81.3%, 50.4%. Reweighting methods sit at 100% precision but cannot add combinations the seed missed. No method reaches the upper right.</desc>
+<rect width="1280" height="700" fill="#F8F7F2"/>
+<rect x="130" y="70" width="770" height="520" fill="#FFFFFF" fill-opacity="0.55" stroke="#D8DDD5"/>
+<line x1="130.0" y1="70" x2="130.0" y2="590" stroke="#D8DDD5"/>
+<text x="130.0" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">30%</text>
+<line x1="258.3" y1="70" x2="258.3" y2="590" stroke="#D8DDD5"/>
+<text x="258.3" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">40%</text>
+<line x1="386.7" y1="70" x2="386.7" y2="590" stroke="#D8DDD5"/>
+<text x="386.7" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">50%</text>
+<line x1="515.0" y1="70" x2="515.0" y2="590" stroke="#D8DDD5"/>
+<text x="515.0" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">60%</text>
+<line x1="643.3" y1="70" x2="643.3" y2="590" stroke="#D8DDD5"/>
+<text x="643.3" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">70%</text>
+<line x1="771.7" y1="70" x2="771.7" y2="590" stroke="#D8DDD5"/>
+<text x="771.7" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">80%</text>
+<line x1="900.0" y1="70" x2="900.0" y2="590" stroke="#D8DDD5"/>
+<text x="900.0" y="612.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="middle">90%</text>
+<line x1="130" y1="590.0" x2="900" y2="590.0" stroke="#D8DDD5"/>
+<text x="120.0" y="594.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end">60%</text>
+<line x1="130" y1="460.0" x2="900" y2="460.0" stroke="#D8DDD5"/>
+<text x="120.0" y="464.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end">70%</text>
+<line x1="130" y1="330.0" x2="900" y2="330.0" stroke="#D8DDD5"/>
+<text x="120.0" y="334.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end">80%</text>
+<line x1="130" y1="200.0" x2="900" y2="200.0" stroke="#D8DDD5"/>
+<text x="120.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end">90%</text>
+<line x1="130" y1="70.0" x2="900" y2="70.0" stroke="#D8DDD5"/>
+<text x="120.0" y="74.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end">100%</text>
+<text x="515.0" y="642.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Diversity: share of real attribute combinations the model generates (recall)</text>
+<text x="0.0" y="0.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle" transform="translate(68,330.0) rotate(-90)">Feasibility: share of generated combinations that exist (precision)</text>
+<line x1="130" y1="70" x2="900" y2="70" stroke="#204E4A" stroke-width="4"/>
+<text x="142.0" y="92.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#204E4A" text-anchor="start">Reweighting (IPF, IPU, raking) sits on this line: it copies real seed records,</text>
+<text x="142.0" y="110.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#204E4A" text-anchor="start">so nothing is impossible, but nothing the seed missed appears either.</text>
+<line x1="174.9" y1="514.6" x2="263.5" y2="318.3" stroke="#204E4A" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="263.5" y1="318.3" x2="391.8" y2="313.1" stroke="#204E4A" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="167.9" y="507.6" width="14" height="14" fill="#204E4A"/>
+<text x="188.9" y="519.6" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">Fuse first, then GAN</text>
+<rect x="256.5" y="311.3" width="14" height="14" fill="#204E4A"/>
+<text x="249.5" y="323.3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">Joint GAN</text>
+<rect x="384.8" y="306.1" width="14" height="14" fill="#204E4A"/>
+<text x="391.8" y="339.1" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="middle">+ diversity penalty</text>
+<circle cx="720.3" cy="131.1" r="8" fill="#B66A46"/>
+<text x="706.3" y="136.1" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">Fine-tuned small LLM, Bayesian-network order</text>
+<text x="706.3" y="154.1" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9A5537" text-anchor="end" font-style="italic">but looser fit to the marginals</text>
+<circle cx="775.5" cy="189.6" r="8" fill="#B66A46"/>
+<text x="761.5" y="194.6" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">Same LLM, random attribute order</text>
+<circle cx="781.9" cy="311.8" r="8" fill="#204E4A"/>
+<text x="767.9" y="316.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">WGAN</text>
+<circle cx="790.9" cy="413.2" r="8" fill="#204E4A"/>
+<text x="776.9" y="418.2" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">VAE</text>
+<circle cx="389.2" cy="270.2" r="8" fill="#B66A46"/>
+<text x="375.2" y="275.2" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="end">GPT-4o, few-shot</text>
+<text x="940.0" y="92.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#204E4A" text-anchor="start">How to read it</text>
+<circle cx="948" cy="123" r="8" fill="#B66A46"/>
+<text x="966.0" y="128.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#263238" text-anchor="start">uses a language model</text>
+<circle cx="948" cy="153" r="8" fill="#204E4A"/>
+<text x="966.0" y="158.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#263238" text-anchor="start">other generative model</text>
+<circle cx="948" cy="193" r="7" fill="none" stroke="#55626B" stroke-width="2"/>
+<text x="966.0" y="198.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Lim et al. (2026)</text>
+<text x="966.0" y="217.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">Korean travel survey, 5% sample</text>
+<rect x="941" y="238" width="14" height="14" fill="none" stroke="#55626B" stroke-width="2"/>
+<text x="966.0" y="250.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Abbasi et al. (2026)</text>
+<text x="966.0" y="269.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">Montreal OD survey + census</text>
+<text x="940.0" y="310.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">The two studies use different data and</text>
+<text x="940.0" y="330.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">definitions. Compare points within a</text>
+<text x="940.0" y="350.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">study, not across.</text>
+<text x="940.0" y="384.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">Nothing reaches the upper right corner:</text>
+<text x="940.0" y="404.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">high feasibility and high diversity</text>
+<text x="940.0" y="424.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#263238" text-anchor="start">together.</text>
+<text x="940.0" y="458.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">Fit to the control totals is the third</text>
+<text x="940.0" y="478.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">axis, not shown. The LLM with the best</text>
+<text x="940.0" y="498.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">feasibility had a looser fit than the VAE</text>
+<text x="940.0" y="518.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">and WGAN.</text>
+</svg>

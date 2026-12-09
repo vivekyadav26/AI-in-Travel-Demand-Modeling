@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
 <title id="t">AI in Travel Demand Modeling</title>
-<desc id="d">59 indexed papers by stage of the travel demand modeling workflow: Data &amp; OD: 2; Population synthesis: 2; Activities &amp; tours: 16; Travel choice: 12; Routes &amp; assignment: 4; Calibration &amp; validation: 3; Forecasting &amp; scenarios: 8; Reviews &amp; benchmarks: 12. 86 percent use a language model.</desc>
+<desc id="d">88 indexed papers by stage of the travel demand modeling workflow: Data &amp; OD: 4; Population synthesis: 7; Activities &amp; tours: 20; Travel choice: 15; Routes &amp; assignment: 9; Calibration &amp; validation: 8; Forecasting &amp; scenarios: 10; Reviews &amp; benchmarks: 15. 58 percent use a language model.</desc>
 <style>.m{animation:drop .45s cubic-bezier(.3,1.4,.6,1) both;transform-box:fill-box}@keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}.yr{opacity:0;animation:yr linear both}@keyframes yr{0%{opacity:0}8%{opacity:1}88%{opacity:1}100%{opacity:0}}.end{animation:fade .6s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){.m,.end{animation:none}.yr{display:none}}</style>
 <rect width="1280" height="360" fill="#F8F7F2"/>
 <text x="56" y="112" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="44" fill="#204E4A">AI in Travel</text>
 <text x="56" y="164" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="44" fill="#204E4A">Demand Modeling</text>
-<text x="56" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#55626B">59 papers, by stage of the model</text>
+<text x="56" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#55626B">88 papers, by stage of the model</text>
 <rect x="56" y="248" width="18" height="18" fill="#B66A46"/>
 <text x="86" y="262" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#55626B">uses a language model</text>
 <rect x="56" y="276" width="18" height="18" fill="#204E4A"/>
@@ -15,92 +15,127 @@
 <line x1="500" y1="260" x2="1268" y2="260" stroke="#D8DDD5" stroke-width="2"/>
 <text class="yr" style="animation-delay:0.40s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2001</text>
 <text class="yr" style="animation-delay:0.81s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2005</text>
-<text class="yr" style="animation-delay:1.22s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2018</text>
-<text class="yr" style="animation-delay:1.63s;animation-duration:1.01s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2024</text>
-<text class="yr" style="animation-delay:2.64s;animation-duration:1.25s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2025</text>
-<text class="yr" style="animation-delay:3.89s;animation-duration:2.09s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2026</text>
-<text class="yr" style="animation-delay:5.98s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2027</text>
-<rect x="512" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.89s"/>
-<rect x="535" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.96s"/>
-<text class="end" style="animation-delay:6.39s" x="512" y="217" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">2</text>
+<text class="yr" style="animation-delay:1.22s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2015</text>
+<text class="yr" style="animation-delay:1.63s;animation-duration:0.53s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2018</text>
+<text class="yr" style="animation-delay:2.16s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2019</text>
+<text class="yr" style="animation-delay:2.57s;animation-duration:0.59s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2020</text>
+<text class="yr" style="animation-delay:3.16s;animation-duration:0.53s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2021</text>
+<text class="yr" style="animation-delay:3.69s;animation-duration:0.53s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2022</text>
+<text class="yr" style="animation-delay:4.22s;animation-duration:0.71s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2023</text>
+<text class="yr" style="animation-delay:4.93s;animation-duration:1.25s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2024</text>
+<text class="yr" style="animation-delay:6.18s;animation-duration:1.37s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2025</text>
+<text class="yr" style="animation-delay:7.55s;animation-duration:2.27s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2026</text>
+<text class="yr" style="animation-delay:9.82s;animation-duration:0.41s" x="1240" y="64" text-anchor="end" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="30" fill="#B66A46">2027</text>
+<rect x="512" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:1.63s"/>
+<rect x="535" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.69s"/>
+<rect x="558" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.55s"/>
+<rect x="512" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:7.62s"/>
+<text class="end" style="animation-delay:10.23s" x="512" y="194" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">4</text>
 <text x="512" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Data &amp;</text>
 <text x="512" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">OD</text>
-<rect x="608" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.03s"/>
-<rect x="631" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.11s"/>
-<text class="end" style="animation-delay:6.39s" x="608" y="217" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">2</text>
+<rect x="608" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:1.22s"/>
+<rect x="631" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:2.16s"/>
+<rect x="654" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.87s"/>
+<rect x="608" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.22s"/>
+<rect x="631" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.69s"/>
+<rect x="654" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.76s"/>
+<rect x="609" y="189" width="16" height="16" fill="none" stroke="#204E4A" stroke-width="2" class="m" style="animation-delay:7.83s"/>
+<text class="end" style="animation-delay:10.23s" x="608" y="171" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">7</text>
 <text x="608" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Population</text>
 <text x="608" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">synthesis</text>
-<rect x="704" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:1.63s"/>
-<rect x="727" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:1.72s"/>
-<rect x="750" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:1.81s"/>
-<rect x="705" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:1.91s"/>
-<rect x="728" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:2.00s"/>
-<rect x="750" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.64s"/>
-<rect x="704" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.72s"/>
-<rect x="727" y="188" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:2.81s"/>
-<rect x="750" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.18s"/>
-<rect x="704" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.25s"/>
-<rect x="727" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.32s"/>
-<rect x="750" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.39s"/>
-<rect x="705" y="143" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:4.47s"/>
-<rect x="728" y="143" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:4.54s"/>
-<rect x="750" y="142" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.61s"/>
-<rect x="704" y="119" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.68s"/>
-<text class="end" style="animation-delay:6.39s" x="704" y="102" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">16</text>
+<rect x="704" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:2.57s"/>
+<rect x="728" y="235" width="16" height="16" fill="none" stroke="#204E4A" stroke-width="2" class="m" style="animation-delay:3.16s"/>
+<rect x="750" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.93s"/>
+<rect x="704" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.01s"/>
+<rect x="727" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.10s"/>
+<rect x="751" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.18s"/>
+<rect x="705" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.26s"/>
+<rect x="727" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.18s"/>
+<rect x="750" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.26s"/>
+<rect x="704" y="165" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:6.34s"/>
+<rect x="727" y="165" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:6.42s"/>
+<rect x="750" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.90s"/>
+<rect x="704" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.98s"/>
+<rect x="727" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:8.05s"/>
+<rect x="751" y="143" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.12s"/>
+<rect x="705" y="120" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.19s"/>
+<rect x="728" y="120" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.26s"/>
+<rect x="750" y="119" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:8.33s"/>
+<rect x="704" y="96" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:8.40s"/>
+<rect x="727" y="96" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:8.47s"/>
+<text class="end" style="animation-delay:10.23s" x="704" y="79" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">20</text>
 <text x="704" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Activities</text>
 <text x="704" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">&amp; tours</text>
-<rect x="800" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.09s"/>
-<rect x="823" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.18s"/>
-<rect x="847" y="235" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:2.27s"/>
-<rect x="800" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.89s"/>
-<rect x="823" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.97s"/>
-<rect x="847" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:3.06s"/>
-<rect x="800" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.75s"/>
-<rect x="823" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.83s"/>
-<rect x="846" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:4.90s"/>
-<rect x="801" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:4.97s"/>
-<rect x="824" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.04s"/>
-<rect x="846" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.98s"/>
-<text class="end" style="animation-delay:6.39s" x="800" y="148" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">12</text>
+<rect x="800" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:1.81s"/>
+<rect x="823" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:2.72s"/>
+<rect x="846" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.04s"/>
+<rect x="800" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.34s"/>
+<rect x="823" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.35s"/>
+<rect x="846" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.43s"/>
+<rect x="801" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.51s"/>
+<rect x="823" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.50s"/>
+<rect x="846" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.58s"/>
+<rect x="801" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:6.66s"/>
+<rect x="823" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:8.54s"/>
+<rect x="846" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:8.61s"/>
+<rect x="800" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:8.69s"/>
+<rect x="824" y="143" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.76s"/>
+<rect x="846" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.82s"/>
+<text class="end" style="animation-delay:10.23s" x="800" y="125" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">15</text>
 <text x="800" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Travel</text>
 <text x="800" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">choice</text>
-<rect x="896" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.14s"/>
-<rect x="920" y="235" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:3.22s"/>
-<rect x="943" y="235" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.12s"/>
-<rect x="897" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.19s"/>
-<text class="end" style="animation-delay:6.39s" x="896" y="194" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">4</text>
+<rect x="896" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:2.87s"/>
+<rect x="919" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.46s"/>
+<rect x="942" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.58s"/>
+<rect x="896" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:5.60s"/>
+<rect x="919" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.74s"/>
+<rect x="943" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:6.82s"/>
+<rect x="896" y="188" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:6.91s"/>
+<rect x="920" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.83s"/>
+<rect x="943" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:8.90s"/>
+<text class="end" style="animation-delay:10.23s" x="896" y="171" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">9</text>
 <text x="896" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Routes &amp;</text>
 <text x="896" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">assignment</text>
-<rect x="992" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.26s"/>
-<rect x="1015" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.33s"/>
-<rect x="1039" y="235" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.40s"/>
-<text class="end" style="animation-delay:6.39s" x="992" y="217" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">3</text>
+<rect x="992" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.01s"/>
+<rect x="1015" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.69s"/>
+<rect x="1038" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:5.68s"/>
+<rect x="992" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:8.97s"/>
+<rect x="1015" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.04s"/>
+<rect x="1038" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.11s"/>
+<rect x="993" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:9.18s"/>
+<rect x="1015" y="188" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:9.25s"/>
+<text class="end" style="animation-delay:10.23s" x="992" y="171" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">8</text>
 <text x="992" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Calibration</text>
 <text x="992" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">&amp; validation</text>
-<rect x="1088" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.36s"/>
-<rect x="1111" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.46s"/>
-<rect x="1134" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.31s"/>
-<rect x="1088" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.39s"/>
-<rect x="1111" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.48s"/>
-<rect x="1135" y="212" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.55s"/>
-<rect x="1089" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.62s"/>
-<rect x="1112" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.69s"/>
-<text class="end" style="animation-delay:6.39s" x="1088" y="171" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">8</text>
+<rect x="1088" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.34s"/>
+<rect x="1111" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.76s"/>
+<rect x="1134" y="234" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.85s"/>
+<rect x="1088" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:5.93s"/>
+<rect x="1111" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.99s"/>
+<rect x="1134" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.07s"/>
+<rect x="1088" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.32s"/>
+<rect x="1111" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.39s"/>
+<rect x="1134" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.47s"/>
+<rect x="1089" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:9.54s"/>
+<text class="end" style="animation-delay:10.23s" x="1088" y="148" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">10</text>
 <text x="1088" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Forecasting</text>
 <text x="1088" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">&amp; scenarios</text>
 <rect x="1184" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:0.40s"/>
 <rect x="1207" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:0.81s"/>
-<rect x="1230" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:1.22s"/>
-<rect x="1184" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:2.55s"/>
-<rect x="1207" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.47s"/>
-<rect x="1230" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.56s"/>
-<rect x="1184" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:3.64s"/>
-<rect x="1208" y="189" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:3.72s"/>
-<rect x="1230" y="188" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.81s"/>
-<rect x="1184" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.76s"/>
-<rect x="1207" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:5.84s"/>
-<rect x="1231" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:5.91s"/>
-<text class="end" style="animation-delay:6.39s" x="1184" y="148" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">12</text>
+<rect x="1230" y="234" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:1.98s"/>
+<rect x="1184" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:3.51s"/>
+<rect x="1207" y="211" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:4.81s"/>
+<rect x="1230" y="211" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:6.01s"/>
+<rect x="1184" y="188" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:6.10s"/>
+<rect x="1207" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.15s"/>
+<rect x="1230" y="188" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.23s"/>
+<rect x="1184" y="165" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:7.31s"/>
+<rect x="1208" y="166" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:7.39s"/>
+<rect x="1230" y="165" width="18" height="18" fill="#204E4A" class="m" style="animation-delay:7.47s"/>
+<rect x="1184" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.61s"/>
+<rect x="1207" y="142" width="18" height="18" fill="#B66A46" class="m" style="animation-delay:9.68s"/>
+<rect x="1231" y="143" width="16" height="16" fill="none" stroke="#B66A46" stroke-width="2" class="m" style="animation-delay:9.75s"/>
+<text class="end" style="animation-delay:10.23s" x="1184" y="125" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-weight="600" font-size="24" fill="#204E4A">15</text>
 <text x="1184" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">Reviews &amp;</text>
 <text x="1184" y="308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="15" fill="#204E4A">benchmarks</text>
 </svg>
