@@ -1,7 +1,7 @@
 # What should change in an agency's population synthesizer?
 
 **Last reviewed:** 2026-12-09
-**Terms:** linked terms are defined in the [glossary](glossary.md). You don't need it to follow the note: each term is explained in plain words where it first appears.
+**Terms:** linked terms are defined in the [glossary](glossary.md). 
 
 ---
 
