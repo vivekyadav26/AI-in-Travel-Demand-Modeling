@@ -1,6 +1,6 @@
 # What should change in an agency's population synthesizer?
 
-**Last reviewed:** 2026-12-09
+**Last reviewed:** 2026-12-14
 **Terms:** linked terms are defined in the [glossary](glossary.md). 
 
 ---
@@ -11,7 +11,7 @@ The method that several agencies use today works and should stay but experiment 
 
 New AI methods can fill those gaps, because they learn patterns instead of copying records. However, each one of them also invents some households that cannot exist.
 
-My recommendation to test: use an AI method only to *add* households to the sample, throw out the impossible ones with simple rules, and leave the rest of the process as-is. LLM synthesizers, populations that evolve to the forecast year, and synthesizers that also write travel diaries are worth watching, but they require more testing. 
+My recommendation to test: use an AI method only to *add* households to the sample, throw out the impossible ones with simple rules, and leave the rest of the process as-is. LLM synthesizers, and populations that evolve to the forecast year, are worth watching, but they require more testing. 
 
 If you are new to population synthesis, following sections go into some more details.
 
@@ -95,7 +95,7 @@ Unfortunately, in the sample, the two kinds look exactly the same. Count the sam
 | Reweighting (IPF, IPU, entropy) | No | No, with one exception (below) |
 | AI generators (VAE, GAN, LLM and others) | Some | Some |
 
-The exception: to converge during rewrighting, some tools put a small value into every empty cell. That can let impossible combinations in, unless someone checks which empty cells are impossible and which were only missed. Borrowing from the region's sample (section 4) is safer at this point, because everything it borrows is a real household from somewhere in the region.
+The exception: to make reweighting converge, some tools put a small value into every empty cell. That can let impossible combinations in, unless someone checks which empty cells are impossible and which were only missed. Borrowing from the region's sample (section 4) is safer at this point, because everything it borrows is a real household from somewhere in the region.
 
 Every method in this note is an answer to this trade-off. With a generator, you get the households the sample missed only by risking some impossible ones (Kim & Bansal, 2023; Lim et al., 2026).
 
@@ -114,8 +114,6 @@ They can broadly be classified into broad four categories and they differ in how
 - **[GAN](glossary.md#generative-adversarial-network-gan)** (generative adversarial network). Two neural networks trained against each other. The first, the generator, creates households. The second, the discriminator, is shown a mix of generated and real households and tries to tell which is which. Each time the discriminator spots a generated household, the generator adjusts to make its households more realistic. In theory, training ends when the discriminator can no longer tell the two apart. 
 
 - **LLM** (large language model, the kind behind ChatGPT). Each household is written as a line of text, such as "age 34, female, 2 cars." The model either learns from survey records to write new lines (Lim et al., 2026), or is asked to build households from examples or from published tables alone (Jones et al., 2026).
-
-Diffusion models, another family of generators, appear in section 11 under outputs.
 
 ---
 
@@ -162,22 +160,20 @@ Two more measures are worth knowing:
 - **Treat totals as estimates, not exact counts.** Census totals for small areas come with a [margin of error](glossary.md#margin-of-error-and-soft-controls). Letting the fit miss uncertain totals a little ([soft controls](glossary.md#margin-of-error-and-soft-controls)) uses tools agencies already have. No new software is needed.
 - **Report more than the totals.** Alongside fit, report how many distinct sample households are used and the effective sample size per [PUMA](glossary.md#short-definitions). Report fit on pairs and triples of attributes, not just single ones. Run several random seeds and report the spread.
 
-### My Next Step: the pilot (based on above synthesis)
+### The pilot (based on above synthesis)
 
 Put a generator in front of the existing reweighting step and change nothing after it.
 
 1. Train a Bayesian network or VAE on PUMS plus the household survey for the region.
 2. Generate candidate households and drop the ones that break explicit [rules](glossary.md#short-definitions) (no one under 16 living alone, no driver's license under 16, and so on).
 3. Add the survivors to the sample and run the existing IPU or entropy balancer against the same totals.
-4. Integerize and place as now.
+4. Turn the weights into whole households and place each household in a zone, using the same integerization and allocation steps the agency uses today.
 
 ![Three panels of household records: the seed sample; generated records added and one rejected by a rule; the enlarged pool weighted by the existing balancer](../assets/synthesis/popsyn-swap-the-seed.svg)
 
 *The seed grows; the controls, the balancer and everything after stay the same. Illustrative records and weights.*
 
 This order keeps the audit trail where it is now, since the totals are still matched by the same reweighting step. Impossible households are caught in one place. Pieces of this already exist in the papers: IPU followed by [CTGAN](glossary.md#generative-adversarial-network-gan) for India, where CTGAN adds attributes to the IPU population (Neekhra et al., 2023); a household VAE whose authors recommend adjusting its output with IPU (Sané et al., 2025); and a maximum entropy model fitted through a Gibbs-sampled pool (Degli Esposti, 2026, preprint).
-
-The pilot passes if the totals fit as well as before, more distinct sample households are used, no rule is broken, and travel model outputs on [holdout](glossary.md#short-definitions) zones are stable (within the [noise floor](glossary.md#noise-floor)) or closer to observed.
 
 ## Background reading
 
@@ -188,44 +184,22 @@ The pilot passes if the totals fit as well as before, more distinct sample house
 ## References
 
 - Abbasi, F., Patterson, Z., & Farooq, B. (2026). Enhancing diversity and feasibility: Joint population synthesis from multi-source data using generative models. arXiv:2602.15270. *Preprint.* <https://arxiv.org/abs/2602.15270>
-- Badu-Marfo, G., Farooq, B., & Patterson, Z. (2020). A differentially private multi-output deep generative networks approach for activity diary synthesis. arXiv:2012.14574. *Preprint.* <https://arxiv.org/abs/2012.14574>
 - Badu-Marfo, G., Farooq, B., & Patterson, Z. (2022). Composite travel generative adversarial networks for tabular and sequential population synthesis. *IEEE Transactions on Intelligent Transportation Systems*, 23(10), 17976–17985. <https://doi.org/10.1109/TITS.2022.3168232>
 - Barthelemy, J., & Toint, P. L. (2013). Synthetic population generation without a sample. *Transportation Science*, 47(2), 266–279. <https://doi.org/10.1287/trsc.1120.0408>
 - Beckman, R. J., Baggerly, K. A., & McKay, M. D. (1996). Creating synthetic baseline populations. *Transportation Research Part A*, 30(6), 415–429. <https://doi.org/10.1016/0965-8564(96)00004-3>
 - Borysov, S. S., Rich, J., & Pereira, F. C. (2019). How to generate micro-agents? A deep generative modeling approach to population synthesis. *Transportation Research Part C*, 106, 73–97. <https://doi.org/10.1016/j.trc.2019.07.006>
-- Darsel, V., Côme, E., Rich, J., Camara Pereira, F., & Oukhellou, L. (2026). The fragility of synthetic populations over time: An evaluation of forecasting strategies for agent-based models. arXiv:2611.12344; WCTR 2026, forthcoming in *Transportation Research Procedia*. *Preprint.* <https://arxiv.org/abs/2611.12344>
 - Degli Esposti, M. (2026). Scalable maximum entropy population synthesis via persistent contrastive divergence. arXiv:2603.27312. *Preprint.* <https://arxiv.org/abs/2603.27312>
 - Deming, W. E., & Stephan, F. F. (1940). On a least squares adjustment of a sampled frequency table when the expected marginal totals are known. *Annals of Mathematical Statistics*, 11(4), 427–444. <https://doi.org/10.1214/aoms/1177731829>
-- Dib, A., & Balać, M. (2026). Diary matching and the spatial distribution of synthetic travel demand: Behavioural representation learning within eqasim. arXiv:2611.41212. *Preprint.* <https://arxiv.org/abs/2611.41212>
-- Dwork, C., Greenewald, K., & Raghavan, M. (2025). Synthetic census data generation via multidimensional multiset sum. *Journal of Privacy and Confidentiality*, 15(2). <https://doi.org/10.29012/jpc.932>
-- Dyer, J., Quera-Bofarull, A., Bishop, N., Farmer, J. D., Calinescu, A., & Wooldridge, M. (2024). Population synthesis as scenario generation for simulation-based planning under uncertainty. *Proceedings of AAMAS 2024*, 490–498. <https://dl.acm.org/doi/10.5555/3635637.3662899>
-- Harland, K., Heppenstall, A., Smith, D., & Birkin, M. (2012). Creating realistic synthetic populations at varying spatial scales: A comparative critique of population synthesis techniques. *Journal of Artificial Societies and Social Simulation*, 15(1), 1. <https://doi.org/10.18564/jasss.1909>
 - Jones, M., Dawson, R., & Mills, J. (2026). A large language model framework for sample-free population synthesis. *PLOS ONE*, 21(6), e0341704. <https://doi.org/10.1371/journal.pone.0341704> (correction: <https://doi.org/10.1371/journal.pone.0356492>)
-- Jutras-Dubé, P., Al-Khasawneh, M. B., Yang, Z., Bas, J., Bastin, F., & Cirillo, C. (2024). Copula-based transferable models for synthetic population generation. *Transportation Research Part C*, 169, 104830. <https://doi.org/10.1016/j.trc.2024.104830>
-- Jutras-Dubé, P., Zaman, R., Bastin, F., Cirillo, C., & Zhang, R. (2026). Masked diffusion for travel diaries synthesis. arXiv:2610.17109. *Preprint.* <https://arxiv.org/abs/2610.17109>
 - Khachman, M., Morency, C., & Ciari, F. (2021). Impact of the geographic resolution on population synthesis quality. *ISPRS International Journal of Geo-Information*, 10(11), 790. <https://doi.org/10.3390/ijgi10110790>
 - Kim, E.-J., & Bansal, P. (2023). A deep generative model for feasible and diverse population synthesis. *Transportation Research Part C*, 148, 104053. <https://doi.org/10.1016/j.trc.2023.104053>
-- Kukic, M., & Bierlaire, M. (2025). Adaptive synthetic generation using one-step Gibbs sampler. *Transportation Research Interdisciplinary Perspectives*, 33, 101597. <https://doi.org/10.1016/j.trip.2025.101597>
 - Kukic, M., Li, X., & Bierlaire, M. (2024). One-step Gibbs sampling for the generation of synthetic households. *Transportation Research Part C*, 166, 104770. <https://doi.org/10.1016/j.trc.2024.104770>
 - Lenormand, M., & Deffuant, G. (2013). Generating a synthetic population of individuals in households: Sample-free vs sample-based methods. *Journal of Artificial Societies and Social Simulation*, 16(4), 12. <https://doi.org/10.18564/jasss.2319>
-- Liao, X., Ma, H., Liu, Y., Wei, Y., He, B. Y., Stanford, C., & Ma, J. (2025). Next-generation travel demand modeling with a generative framework for household activity coordination. arXiv:2507.08871. *Preprint.* <https://arxiv.org/abs/2507.08871>
 - Lim, S.-Y., Yun, H., Bansal, P., Kim, D.-K., & Kim, E.-J. (2026). A large language model for feasible and diverse population synthesis. *Transportation Research Part C*, 185, 105581. <https://doi.org/10.1016/j.trc.2026.105581>
-- Mensah, D. O., Badu-Marfo, G., & Farooq, B. (2025). Robustness analysis of deep learning models for population synthesis. *Transportation Research Procedia*, 82, 3790–3806. <https://doi.org/10.1016/j.trpro.2024.12.016>
 - Moreno, A. T., & Moeckel, R. (2018). Population synthesis handling three geographical resolutions. *ISPRS International Journal of Geo-Information*, 7(5), 174. <https://doi.org/10.3390/ijgi7050174>
 - Neekhra, B., Kapoor, K., & Gupta, D. (2023). Synthpop++: A hybrid framework for generating a country-scale synthetic population. ICLR 2023 AI4ABM workshop; arXiv:2304.12284. <https://arxiv.org/abs/2304.12284>
-- Pachet, F., & Zucker, J.-D. (2026). Maximum entropy relaxation of multi-way cardinality constraints for synthetic population generation. arXiv:2603.22558. *Preprint.* <https://arxiv.org/abs/2603.22558>
-- Prédhumeau, M., & Manley, E. (2023). A synthetic population for agent-based modelling in Canada. *Scientific Data*, 10, 148. <https://doi.org/10.1038/s41597-023-02030-4>
-- Qin, Z., Ling, Y., Wang, L., Câmara Pereira, F., & Ma, Z. (2026a). SemaPop: Semantic-persona conditioned and controllable population synthesis. arXiv:2602.11569. *Preprint.* <https://arxiv.org/abs/2602.11569>
-- Qin, Z., Wang, L., Ling, Y., & Ma, Z. (2026b). A Bayesian framework for evaluating scenario compatibility in generative population synthesis. arXiv:2607.03190; accepted to IEEE ITSC 2026. *Preprint.* <https://arxiv.org/abs/2607.03190>
-- Rastogi, T., Jonsson, D., & Karlström, A. (2025). Population synthesis using incomplete microsample. *Transportation Research Procedia*, 86, 80–87. <https://doi.org/10.1016/j.trpro.2025.04.011>
 - Rezvany, N., Kukic, M., & Bierlaire, M. (2024). A review of activity-based disaggregate travel demand models. *Findings*. <https://doi.org/10.32866/001c.125431>
-- Rineer, J., Kruskamp, N., Kery, C., Jones, K., Hilscher, R., & Bobashev, G. (2025). A national synthetic populations dataset for the United States. *Scientific Data*, 12, 144. <https://doi.org/10.1038/s41597-025-04380-7>
 - Sané, A. R., Belaroussi, R., Hankach, P., & Vandanjon, P.-O. (2025). Population synthesis with deep generative model: A joint household-individual approach. *Computational Urban Science*, 5, 34. <https://doi.org/10.1007/s43762-025-00195-9>
-- Shone, F., & Hillel, T. (2025). Synthesising activity participations and scheduling with deep generative machine learning. arXiv:2501.10221. *Preprint.* <https://arxiv.org/abs/2501.10221>
-- Smith, A., Lovelace, R., & Birkin, M. (2017). Population synthesis with quasirandom integer sampling. *Journal of Artificial Societies and Social Simulation*, 20(4), 14. <https://doi.org/10.18564/jasss.3550>
 - Sun, L., & Erath, A. (2015). A Bayesian network approach for population synthesis. *Transportation Research Part C*, 61, 49–62. <https://doi.org/10.1016/j.trc.2015.10.010>
-- Wickramasinghe, B. N., Singh, D., & Padgham, L. (2020). Building a large synthetic population from Australian census data. arXiv:2008.11660 (ABMUS 2019 workshop). <https://arxiv.org/abs/2008.11660>
-- Wu, Y., Qin, Z., & Ma, Z. (2026). A representativeness-privacy-utility evaluation framework for synthetic trip data generation. *Artificial Intelligence for Transportation*, 7, 100075. <https://doi.org/10.1016/j.ait.2026.100075>
-- Yaméogo, B. F., Hankach, P., Vandanjon, P.-O., & Gastineau, P. (2023). Allocating synthetic population to a finer spatial scale: An integer quadratic programming formulation. *Environment and Planning B*, 50(2), 515–540. <https://doi.org/10.1177/23998083221120019>
 - Yaméogo, B. F., Vandanjon, P.-O., Gastineau, P., & Hankach, P. (2021). Generating a two-layered synthetic population for French municipalities: Results and evaluation of four synthetic reconstruction methods. *Journal of Artificial Societies and Social Simulation*, 24(2), 5. <https://doi.org/10.18564/jasss.4482>
 - Ye, X., Konduri, K., Pendyala, R. M., Sana, B., & Waddell, P. (2009). A methodology to match distributions of both household and person attributes in the generation of synthetic populations. 88th Annual Meeting of the Transportation Research Board. <https://trid.trb.org/View/881554>

@@ -14,7 +14,7 @@ A balancer normally treats every control as exact, a hard control. The synthetic
 
 The usual measure of uncertainty is the coefficient of variation (CV): the standard error, MOE / 1.645, divided by the estimate. Many users treat ACS estimates with a CV above 30–40% as unreliable. A simpler alternative to soft controls is to coarsen: control the noisy variable at tract level, where the CVs are smaller, instead of at block group.
 
-Soft controls are not automatically closer to the truth. They only spread the error differently, so the test needs counts the balancer never saw. That is why [popsyn-02](../resources/my_experiments/popsyn-02-soft-controls.md) scores each variant against the decennial census. The population note covers the argument in [stage 1](population-synthesis.md#stage-1-control-tables).
+Soft controls are not automatically closer to the truth. They only spread the error differently, so the test needs counts the balancer never saw. That is why [popsyn-02](../resources/my_experiments/popsyn-02-soft-controls.md) scores each variant against the decennial census. The population note covers the argument in [section 9](population-synthesis.md#do-now).
 
 ## Iterative proportional fitting (IPF)
 
@@ -36,7 +36,7 @@ Entropy is a number for how evenly something is spread. Take 100 trips. If they 
 
 Entropy balancing (Hainmueller, 2012) uses a close relative, relative entropy, which measures how far one set of weights has moved from another. The balancer has to hit the control totals, and many sets of weights do. Among those, it picks the one that has moved least from the starting weights.
 
-The bottom row shows why that matters. The control asks for 450 zero-car households, and both answers deliver it. Answer A raises all three zero-car households a little. Answer B puts most of the increase on one of them. A model run on B would copy that one household 250 times, and whatever is odd about it gets copied too. The effective sample under the bars, which is Kish's measure, counts how many households are really carrying the result. A keeps 9 of 10, and B keeps 8. In a real synthesis the gap is much bigger. The population note cites a benchmark where one method was effectively using about 1.2% of the population ([stage 4](population-synthesis.md#stage-4-balancer)).
+The bottom row shows why that matters. The control asks for 450 zero-car households, and both answers deliver it. Answer A raises all three zero-car households a little. Answer B puts most of the increase on one of them. A model run on B would copy that one household 250 times, and whatever is odd about it gets copied too. The effective sample under the bars, which is Kish's measure, counts how many households are really carrying the result. A keeps 9 of 10, and B keeps 8. In a real synthesis the gap can be much bigger. In one synthetic benchmark, generalized raking was effectively using about 1.2% of the population (Degli Esposti, 2026, preprint).
 
 PopulationSim's balancer is built on the same kind of objective. So when the note says "measure what the balancer does", this is the number to report.
 
