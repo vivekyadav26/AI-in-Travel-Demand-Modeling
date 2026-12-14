@@ -7,13 +7,13 @@
 
 ## 1. What's the short answer?
 
-The method agencies use today works and should stay but experiment with the new methods. The weak point of the existing methods is the sample: it can only copy households that are present in it. If a specific type of household was never surveyed, it never appears in the synthetic population. The totals still match, but it goes unnoticed. 
+The method that several agencies use today works and should stay but experiment with the new methods. The weak point of the existing methods is the sample: it can only copy households that are present in it. If a specific type of household was never surveyed, it never appears in the synthetic population. The totals still match, but it goes unnoticed. 
 
-New AI methods can fill those gaps, because they learn patterns instead of copying records. But every one of them also invents some households that cannot exist.
+New AI methods can fill those gaps, because they learn patterns instead of copying records. However, each one of them also invents some households that cannot exist.
 
-My recommendation: use an AI method only to *add* households to the sample, throw out the impossible ones with simple rules, and leave the rest of the process as-is. LLM synthesizers, populations that evolve to the forecast year, and synthesizers that also write travel diaries are worth watching, but they require more testing (which I plan to do in upcoming weeks). 
+My recommendation to test: use an AI method only to *add* households to the sample, throw out the impossible ones with simple rules, and leave the rest of the process as-is. LLM synthesizers, populations that evolve to the forecast year, and synthesizers that also write travel diaries are worth watching, but they require more testing. 
 
-If you are new to population synthesis, section 2 explains how it works, starting from the basics.
+If you are new to population synthesis, following sections go into some more details.
 
 ---
 
