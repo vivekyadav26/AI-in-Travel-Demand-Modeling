@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 818" width="1280" height="818" role="img" aria-labelledby="t d">
+<title id="t">Where the new methods plug in, and how much evidence each needs</title>
+<desc id="d">Where each new method plugs into the population synthesis pipeline (control tables, seed sample, generator, balancer, integerize and place, forecast year, outputs) and how much evidence it needs first. Now: soft targets for noisy tables; count seed households used and report effective sample size, multi-way fit and spread over runs; quasirandom integer sampling; swap test on ABM outputs. Pilot: survey and census fusion, copula transfer from a donor region, seed enrichment with a rule filter, one-step Gibbs households. Later: scenario targets with a compatibility check, a small fine-tuned LLM as plausibility filter, project then resample for forecast years. Watch: sample-free LLM where no microdata exist, persona-conditioned generators, joint people-and-diary models, privacy-guaranteed shareable populations.</desc>
+<rect width="1280" height="818" fill="#F8F7F2"/>
+<defs><marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#204E4A"/></marker></defs>
+<rect x="200" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="267.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Control tables</text>
+<path d="M336 72 H345" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="348" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="415.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Seed sample</text>
+<path d="M484 72 H493" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="496" y="52" width="134" height="40" rx="4" fill="#FFFFFF" stroke="#204E4A" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="563.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Generator</text>
+<path d="M632 72 H641" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="644" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="711.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Balancer</text>
+<path d="M780 72 H789" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="792" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="859.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Integerize, place</text>
+<path d="M928 72 H937" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="940" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="1007.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Forecast year</text>
+<path d="M1076 72 H1085" stroke="#204E4A" stroke-width="1.5" marker-end="url(#ah3)"/>
+<rect x="1088" y="52" width="134" height="40" rx="4" fill="#DCE8DF" stroke="#204E4A" stroke-width="0" />
+<text x="1155.0" y="77.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#204E4A" text-anchor="middle">Outputs</text>
+<text x="563.0" y="112.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="middle" font-style="italic">new step</text>
+<rect x="30" y="130" width="1192" height="136" fill="#FFFFFF" fill-opacity="0.55"/>
+<line x1="30" y1="130" x2="1222" y2="130" stroke="#D8DDD5"/>
+<text x="40.0" y="164.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#204E4A" text-anchor="start">Now</text>
+<text x="40.0" y="185.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">no new method</text>
+<rect x="200" y="146" width="134" height="86" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="200" y="146" width="5" height="86" fill="#204E4A"/>
+<text x="214.0" y="168.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Treat noisy</text>
+<text x="214.0" y="186.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">tables as soft</text>
+<text x="214.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">targets (margins</text>
+<text x="214.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">of error)</text>
+<rect x="644" y="146" width="134" height="104" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="644" y="146" width="5" height="104" fill="#204E4A"/>
+<text x="658.0" y="168.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Count seed</text>
+<text x="658.0" y="186.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">households used;</text>
+<text x="658.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">report N_eff,</text>
+<text x="658.0" y="222.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">multi-way fit,</text>
+<text x="658.0" y="240.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">spread over runs</text>
+<rect x="792" y="146" width="134" height="50" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="792" y="146" width="5" height="50" fill="#204E4A"/>
+<text x="806.0" y="168.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Quasirandom</text>
+<text x="806.0" y="186.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">integer sampling</text>
+<rect x="1088" y="146" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="1088" y="146" width="5" height="68" fill="#204E4A"/>
+<text x="1102.0" y="168.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Swap test: do the</text>
+<text x="1102.0" y="186.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">ABM's outputs</text>
+<text x="1102.0" y="204.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">move?</text>
+<line x1="30" y1="266" x2="1222" y2="266" stroke="#D8DDD5"/>
+<text x="40.0" y="300.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#204E4A" text-anchor="start">Pilot</text>
+<text x="40.0" y="321.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">one region, one run</text>
+<rect x="348" y="282" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="348" y="282" width="5" height="68" fill="#204E4A"/>
+<text x="362.0" y="304.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Fuse survey and</text>
+<text x="362.0" y="322.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">census in one</text>
+<text x="362.0" y="340.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">model</text>
+<rect x="348" y="360" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="348" y="360" width="5" height="68" fill="#204E4A"/>
+<text x="362.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Borrow structure</text>
+<text x="362.0" y="400.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">from a donor</text>
+<text x="362.0" y="418.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">region (copula)</text>
+<rect x="496" y="282" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="496" y="282" width="5" height="68" fill="#204E4A"/>
+<text x="510.0" y="304.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Enrich thin</text>
+<text x="510.0" y="322.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">seeds, then</text>
+<text x="510.0" y="340.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">filter by rules</text>
+<rect x="496" y="360" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="496" y="360" width="5" height="68" fill="#204E4A"/>
+<text x="510.0" y="382.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Whole households</text>
+<text x="510.0" y="400.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">at once (one-step</text>
+<text x="510.0" y="418.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Gibbs)</text>
+<rect x="30" y="444" width="1192" height="118" fill="#FFFFFF" fill-opacity="0.55"/>
+<line x1="30" y1="444" x2="1222" y2="444" stroke="#D8DDD5"/>
+<text x="40.0" y="478.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#204E4A" text-anchor="start">Later</text>
+<text x="40.0" y="499.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">after more evidence</text>
+<rect x="200" y="460" width="134" height="86" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="200" y="460" width="5" height="86" fill="#204E4A"/>
+<text x="214.0" y="482.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Scenario targets,</text>
+<text x="214.0" y="500.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">with a</text>
+<text x="214.0" y="518.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">compatibility</text>
+<text x="214.0" y="536.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">check</text>
+<rect x="496" y="460" width="134" height="86" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="496" y="460" width="5" height="86" fill="#B66A46"/>
+<text x="510.0" y="482.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Small fine-tuned</text>
+<text x="510.0" y="500.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">LLM as</text>
+<text x="510.0" y="518.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">plausibility</text>
+<text x="510.0" y="536.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">filter</text>
+<rect x="940" y="460" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="940" y="460" width="5" height="68" fill="#204E4A"/>
+<text x="954.0" y="482.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Project, then</text>
+<text x="954.0" y="500.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">resample when new</text>
+<text x="954.0" y="518.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">data arrive</text>
+<line x1="30" y1="562" x2="1222" y2="562" stroke="#D8DDD5"/>
+<text x="40.0" y="596.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" fill="#204E4A" text-anchor="start">Watch</text>
+<text x="40.0" y="617.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#55626B" text-anchor="start">research only</text>
+<rect x="348" y="578" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="348" y="578" width="5" height="68" fill="#B66A46"/>
+<text x="362.0" y="600.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Sample-free LLM,</text>
+<text x="362.0" y="618.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">only where no</text>
+<text x="362.0" y="636.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">microdata</text>
+<rect x="496" y="578" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="496" y="578" width="5" height="68" fill="#B66A46"/>
+<text x="510.0" y="600.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Generators</text>
+<text x="510.0" y="618.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">steered by LLM</text>
+<text x="510.0" y="636.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">personas</text>
+<rect x="1088" y="578" width="134" height="68" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="1088" y="578" width="5" height="68" fill="#204E4A"/>
+<text x="1102.0" y="600.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">One model for</text>
+<text x="1102.0" y="618.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">people and travel</text>
+<text x="1102.0" y="636.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">diaries</text>
+<rect x="1088" y="656" width="134" height="86" rx="3" fill="#FFFFFF" stroke="#D8DDD5"/>
+<rect x="1088" y="656" width="5" height="86" fill="#204E4A"/>
+<text x="1102.0" y="678.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">Shareable</text>
+<text x="1102.0" y="696.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">populations with</text>
+<text x="1102.0" y="714.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">privacy</text>
+<text x="1102.0" y="732.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#263238" text-anchor="start">guarantees</text>
+<line x1="30" y1="758" x2="1222" y2="758" stroke="#D8DDD5"/>
+<rect x="40" y="777" width="5" height="16" fill="#B66A46"/>
+<text x="54.0" y="790.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">uses a language model</text>
+<rect x="250" y="777" width="5" height="16" fill="#204E4A"/>
+<text x="264.0" y="790.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="start">other methods</text>
+<text x="1240.0" y="790.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#55626B" text-anchor="end" font-style="italic">Lower on the page: needs more evidence first.</text>
+</svg>

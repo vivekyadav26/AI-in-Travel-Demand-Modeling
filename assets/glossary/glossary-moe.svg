@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t d">
+<title id="t">Margin of error and soft controls</title>
+<desc id="d">Four block groups, each with an ACS estimate and its margin-of-error band. The hard control result sits on the estimate; the soft control result moves inside the band toward an independent count, more so where the coefficient of variation is high.</desc>
+<rect width="1200" height="520" fill="#F8F7F2"/>
+<text x="40.0" y="44.0" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" fill="#204E4A" text-anchor="start">A control with a margin of error is a range, not a number</text>
+<text x="40.0" y="70.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">One-person households in four block groups. The band is the ACS estimate plus or minus its 90% margin of error. A hard control makes the balancer hit the</text>
+<text x="40.0" y="88.9" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#55626B" text-anchor="start">estimate exactly. A soft control lets it land anywhere sensible in the band, and pulls less the wider the band is.</text>
+<text x="990.0" y="132.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#55626B" text-anchor="middle">CV</text>
+<text x="1080.0" y="132.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#55626B" text-anchor="middle">importance</text>
+<text x="40.0" y="175.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Block group A</text>
+<text x="40.0" y="193.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">estimate 120 ± 20</text>
+<rect x="506.2" y="161.0" width="98.5" height="18.0" rx="3" fill="#DCE8DF" stroke="#7A9A84" stroke-width="1"/>
+<line x1="555.4" y1="156" x2="555.4" y2="184" stroke="#204E4A" stroke-width="2"/>
+<circle cx="555.4" cy="170" r="6" fill="#C9A15B" stroke="#86662A" stroke-width="1.5"/>
+<polygon points="550.5,162 558.5,170 550.5,178 542.5,170" fill="#204E4A"/>
+<circle cx="545.5" cy="170" r="7" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="990.0" y="175.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">10%</text>
+<text x="1080.0" y="175.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">0.99</text>
+<text x="40.0" y="237.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Block group B</text>
+<text x="40.0" y="255.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">estimate 45 ± 40</text>
+<rect x="272.3" y="223.0" width="196.9" height="18.0" rx="3" fill="#DCE8DF" stroke="#7A9A84" stroke-width="1"/>
+<line x1="370.8" y1="218" x2="370.8" y2="246" stroke="#204E4A" stroke-width="2"/>
+<circle cx="370.8" cy="232" r="6" fill="#C9A15B" stroke="#86662A" stroke-width="1.5"/>
+<polygon points="415.1,224 423.1,232 415.1,240 407.1,232" fill="#204E4A"/>
+<circle cx="427.4" cy="232" r="7" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="990.0" y="237.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#86662A" text-anchor="middle">54%</text>
+<text x="1080.0" y="237.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">0.77</text>
+<text x="40.0" y="299.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Block group C</text>
+<text x="40.0" y="317.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">estimate 210 ± 35</text>
+<rect x="690.8" y="285.0" width="172.3" height="18.0" rx="3" fill="#DCE8DF" stroke="#7A9A84" stroke-width="1"/>
+<line x1="776.9" y1="280" x2="776.9" y2="308" stroke="#204E4A" stroke-width="2"/>
+<circle cx="776.9" cy="294" r="6" fill="#C9A15B" stroke="#86662A" stroke-width="1.5"/>
+<polygon points="769.5,286 777.5,294 769.5,302 761.5,294" fill="#204E4A"/>
+<circle cx="762.2" cy="294" r="7" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="990.0" y="299.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">10%</text>
+<text x="1080.0" y="299.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">0.99</text>
+<text x="40.0" y="361.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="start">Block group D</text>
+<text x="40.0" y="379.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">estimate 30 ± 38</text>
+<rect x="260.0" y="347.0" width="167.4" height="18.0" rx="3" fill="#DCE8DF" stroke="#7A9A84" stroke-width="1"/>
+<line x1="333.8" y1="342" x2="333.8" y2="370" stroke="#204E4A" stroke-width="2"/>
+<circle cx="333.8" cy="356" r="6" fill="#C9A15B" stroke="#86662A" stroke-width="1.5"/>
+<polygon points="296.9,348 304.9,356 296.9,364 288.9,356" fill="#204E4A"/>
+<circle cx="289.5" cy="356" r="7" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="990.0" y="361.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#86662A" text-anchor="middle">77%</text>
+<text x="1080.0" y="361.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#263238" text-anchor="middle">0.63</text>
+<line x1="260" y1="396" x2="900" y2="396" stroke="#D8DDD5" stroke-width="1"/>
+<text x="260.0" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">0</text>
+<text x="383.1" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">50</text>
+<text x="506.2" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">100</text>
+<text x="629.2" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">150</text>
+<text x="752.3" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">200</text>
+<text x="875.4" y="414.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#55626B" text-anchor="middle">250</text>
+<text x="580.0" y="432.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#55626B" text-anchor="middle">one-person households</text>
+<circle cx="46" cy="462" r="6" fill="#C9A15B" stroke="#86662A" stroke-width="1.5"/>
+<text x="60.0" y="466.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">hard control result (= estimate)</text>
+<polygon points="306,454 314,462 306,470 298,462" fill="#204E4A"/>
+<text x="322.0" y="466.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">soft control result</text>
+<circle cx="472" cy="462" r="7" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="486.0" y="466.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">independent count (for example the decennial census)</text>
+<text x="40.0" y="496.0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">CV is the coefficient of variation, (MOE / 1.645) / estimate. Importance here is 1 / (1 + CV²). Block groups B and D have CVs above 40%, so they pull less, and the other</text>
+<text x="40.0" y="512.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#55626B" text-anchor="start">controls move the soft result toward the independent count. The numbers are made up for the picture.</text>
+</svg>
